@@ -1,0 +1,163 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"on-primary-fixed-variant":"#2f2ebe","on-secondary-fixed-variant":"#004e5c","on-tertiary-fixed-variant":"#005236","surface-container-low":"#171b27","surface-container":"#1b1f2b","surface-container-highest":"#313441","secondary-fixed-dim":"#4cd7f6","on-tertiary":"#003824","primary":"#c0c1ff","surface-container-lowest":"#0a0e19","tertiary-fixed-dim":"#4edea3","secondary-fixed":"#acedff","inverse-surface":"#dfe2f2","on-secondary-fixed":"#001f26","on-background":"#dfe2f2","on-tertiary-fixed":"#002113","tertiary-container":"#00885d","on-tertiary-container":"#000703","surface-variant":"#313441","on-error-container":"#ffdad6","outline-variant":"#464554","secondary-container":"#03b5d3","error":"#ffb4ab","primary-fixed-dim":"#c0c1ff","primary-container":"#8083ff","error-container":"#93000a","on-surface-variant":"#c7c4d7","secondary":"#4cd7f6","on-primary-container":"#0d0096","inverse-primary":"#494bd6","on-secondary-container":"#00424e","surface-container-high":"#262a36","surface-tint":"#c0c1ff","on-error":"#690005","surface-dim":"#0f131e","tertiary-fixed":"#6ffbbe","outline":"#908fa0","on-primary-fixed":"#07006c","primary-fixed":"#e1e0ff","background":"#0f131e","on-secondary":"#003640","on-surface":"#dfe2f2","tertiary":"#4edea3","surface-bright":"#353945","on-primary":"#1000a9","surface":"#0f131e","inverse-on-surface":"#2c303c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"xs":"0.25rem","gutter":"1rem","margin-mobile":"1rem","sm":"0.5rem","lg":"1.5rem","margin-desktop":"2rem","xl":"2.5rem","md":"1rem","base":"4px"},"fontFamily":{"display-lg":["Inter"],"headline-md":["Inter"],"label-sm":["JetBrains Mono"],"headline-lg":["Inter"],"code-md":["JetBrains Mono"],"body-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"1.2","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"600"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"450"}],"body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/><style id="landing-polish">
+section .group,section article{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+section .group:hover,section article:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.28),0 0 30px rgba(76,215,246,.06)}
+</style></head><body class="bg-background font-body-md text-on-background flex items-center justify-center min-h-screen"><main class="w-full max-w-7xl px-4 sm:px-6 lg:px-8"><div class="flex flex-col w-full text-on-surface">
+<section class="relative w-full min-h-[600px] flex items-center justify-center overflow-hidden py-margin-desktop">
+<div class="absolute inset-0 z-0">
+<svg class="w-full h-full opacity-30" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<radialgradient cx="20%" cy="20%" id="meshGrad1" r="50%">
+<stop offset="0%" stop-color="#03b5d3" stop-opacity="0.5"></stop>
+<stop offset="100%" stop-color="transparent" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="80%" cy="80%" id="meshGrad2" r="60%">
+<stop offset="0%" stop-color="#494bd6" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="transparent" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<rect fill="url(#meshGrad1)" height="100" width="100"></rect>
+<rect fill="url(#meshGrad2)" height="100" width="100"></rect>
+</svg>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-lg max-w-3xl px-margin-mobile">
+<div class="inline-flex items-center gap-sm bg-surface-container-high/80 backdrop-blur-md px-md py-sm rounded-full shadow-md text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">memory</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">RepoMind v2.0 Released</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-background">
+        Code Intelligence, <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary-fixed-dim">Reimagined</span>.
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        Navigate complex codebases with superhuman speed. RepoMind deeply understands your architecture, providing context-aware answers, dynamic maps, and actionable insights.
+      </p>
+<div class="flex items-center gap-md mt-sm">
+<button class="bg-primary text-on-primary font-headline-md text-headline-md px-xl py-md rounded-lg shadow-lg relative group overflow-hidden transition-transform hover:scale-105">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"></div>
+<span class="relative flex items-center gap-sm">
+<span class="material-symbols-outlined">api</span>
+            Connect GitHub
+          </span>
+</button>
+<button class="bg-surface-container-highest/50 backdrop-blur text-on-surface font-headline-md text-headline-md px-lg py-md rounded-lg hover:bg-surface-container-highest transition-colors">
+          View Docs
+        </button>
+</div>
+<div class="flex items-center gap-sm mt-1" aria-label="Subhankar Matia social profiles">
+<a href="https://github.com/Subhankar213" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-sm px-md py-sm rounded-lg bg-surface-container-highest/50 border border-outline-variant/20 text-on-surface-variant hover:text-on-surface hover:border-secondary/50 hover:bg-surface-container-high transition-all duration-300 hover:-translate-y-0.5" aria-label="Subhankar Matia GitHub">
+<svg class="w-5 h-5 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.4-1.35-1.77-1.35-1.77-1.1-.75.08-.74.08-.74 1.2.09 1.83 1.23 1.83 1.23 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.77-1.62-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.81 5.64-5.49 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/></svg>
+<span class="font-label-sm text-label-sm">GitHub</span>
+</a>
+<a href="https://www.linkedin.com/in/subhankar-matia-0737b3307/" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-sm px-md py-sm rounded-lg bg-surface-container-highest/50 border border-outline-variant/20 text-on-surface-variant hover:text-on-surface hover:border-secondary/50 hover:bg-surface-container-high transition-all duration-300 hover:-translate-y-0.5" aria-label="Subhankar Matia LinkedIn">
+<svg class="w-5 h-5 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM3.56 20.45h3.56V9H3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0Z"/></svg>
+<span class="font-label-sm text-label-sm">LinkedIn</span>
+</a>
+</div>
+</div>
+</section>
+<section class="w-full px-4 sm:px-6 lg:px-8 py-xl relative z-20 -mt-16">
+<div class="bg-surface-container/60 backdrop-blur-xl rounded-xl shadow-xl overflow-hidden p-md max-w-4xl mx-auto flex flex-col gap-md">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-sm">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-fixed-dim"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+</div>
+<span class="font-code-md text-code-md text-on-surface-variant">terminal — bash</span>
+</div>
+<div class="font-code-md text-code-md space-y-sm text-primary-fixed-dim">
+<p><span class="text-tertiary-fixed">~ $</span> repomind analyze --target ./core-services</p>
+<p class="text-on-surface-variant opacity-80">Scanning 42,019 lines of code across 156 files...</p>
+<div class="flex items-center gap-sm">
+<div class="w-full bg-surface-container-highest rounded-full h-1">
+<div class="bg-primary h-1 rounded-full w-3/4 animate-pulse"></div>
+</div>
+<span class="text-xs">75%</span>
+</div>
+<p class="text-secondary-fixed mt-md">> Insight: Circular dependency detected in UserAuth module.</p>
+<p class="text-on-surface">> Generating refactoring plan...</p>
+</div>
+</div>
+</section>
+<section class="py-xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-7">
+<div class="bg-surface-container-low rounded-xl p-6 lg:p-7 shadow-md hover:-translate-y-1 transition-transform group relative overflow-hidden min-w-0">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-md block">forum</span>
+<h3 class="font-headline-lg text-headline-lg text-on-background mb-sm break-normal">Context-Aware Chat</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Ask questions about your codebase in plain English. Get answers backed by actual repository context, not generic advice.</p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 lg:p-7 shadow-md hover:-translate-y-1 transition-transform group relative overflow-hidden min-w-0">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-4xl text-secondary mb-md block">account_tree</span>
+<h3 class="font-headline-lg text-headline-lg text-on-background mb-sm break-normal">Architecture Mapping</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Visualize complex dependencies instantly. Auto-generate live architecture diagrams that stay in sync with your master branch.</p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 lg:p-7 shadow-md hover:-translate-y-1 transition-transform group relative overflow-hidden min-w-0">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-4xl text-tertiary mb-md block">troubleshoot</span>
+<h3 class="font-headline-lg text-headline-lg text-on-background mb-sm break-normal">Deep Insights</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Proactive identification of security vulnerabilities, performance bottlenecks, and technical debt before they reach production.</p>
+</div>
+</section>
+<section class="py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+<div class="text-center mb-xl">
+<h2 class="font-headline-md text-headline-md text-on-background">Trusted by Engineering Leaders</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg max-w-4xl mx-auto">
+<div class="bg-surface-container-high rounded-xl p-lg shadow-md relative">
+<span class="material-symbols-outlined absolute top-lg right-lg text-surface-variant text-4xl">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-surface mb-md relative z-10">"RepoMind has cut our onboarding time for new senior engineers in half. The ability to instantly understand undocumented microservices is invaluable."</p>
+<div class="flex items-center gap-sm mt-auto">
+<div class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center font-headline-md text-primary">SM</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-background">Subhankar Matia</div>
+<div class="font-code-md text-code-md text-on-surface-variant text-xs">JIS College of Engineering</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high rounded-xl p-lg shadow-md relative">
+<span class="material-symbols-outlined absolute top-lg right-lg text-surface-variant text-4xl">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-surface mb-md relative z-10">"The architecture mapping feature caught a critical circular dependency before we shipped. It's like having a principal architect reviewing every PR."</p>
+<div class="flex items-center gap-sm mt-auto">
+<div class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center font-headline-md text-secondary">S</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-background">Sujal</div>
+<div class="font-code-md text-code-md text-on-surface-variant text-xs">Data Analyst</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main>
+<script>
+(function() {
+  const routes = {'dashboard': 'dashboard/code.html', 'repo-explorer': 'explorer_react/code.html', 'ai-chat': 'ai_assistant_repomind/code.html', 'architecture': 'architecture_react_reconciler/code.html', 'insights': 'insights_facebook_react/code.html', 'activity': 'contributors_facebook_react/code.html', 'search': 'global_search/code.html', 'global-search': 'global_search/code.html', 'settings': 'chat_assistant/code.html', 'chat-ai': 'chat_assistant/code.html', 'analysis-history': 'insights_facebook_react/code.html', 'repositories': 'explorer_react/code.html'};
+  function go(path) {
+    const target = routes[path];
+    if (!target) return;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: 'repomind-navigate', path }, '*');
+    } else {
+      window.location.href = '../' + target;
+    }
+  }
+  document.addEventListener('click', function(e) {
+    const link = e.target.closest('a[data-path]');
+    if (!link) return;
+    const path = link.getAttribute('data-path');
+    if (routes[path]) { e.preventDefault(); go(path); }
+  });
+  window.RepoMindNavigate = go;
+})();
+</script>
+<script src="../backend-client.js"></script><script>
+(function(){
+ const btn=[...document.querySelectorAll('button')].find(b=>b.textContent.includes('Connect GitHub'));
+ const docs=[...document.querySelectorAll('button')].find(b=>b.textContent.includes('View Docs'));
+ function go(path){ if(window.parent&&window.parent!==window) window.parent.postMessage({type:'repomind-navigate',path},'*'); }
+ btn?.addEventListener('click',()=>go('dashboard'));
+ docs?.addEventListener('click',()=>{const box=document.createElement('div');box.style.cssText='position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:rgba(4,7,15,.72);backdrop-filter:blur(10px);padding:24px';box.innerHTML='<div style="max-width:560px;width:100%;padding:28px;border:1px solid rgba(76,215,246,.22);border-radius:20px;background:#171b27;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#dfe2f2;font-family:Inter,Arial"><div style="color:#4cd7f6;font:600 11px JetBrains Mono,monospace;letter-spacing:.12em">REPOMIND DOCUMENTATION</div><h2 style="font-size:28px;margin:10px 0">Repository intelligence, without the noise.</h2><p style="line-height:1.7;color:#c7c4d7">Connect a repository to explore architecture, search the codebase, chat with context, inspect activity, and review security insights.</p><button id="closeDocs" style="margin-top:12px;border:0;border-radius:10px;padding:11px 18px;background:#c0c1ff;color:#1000a9;font-weight:700;cursor:pointer">Close</button></div>';
+ document.body.appendChild(box);box.querySelector('#closeDocs').onclick=()=>box.remove();box.onclick=e=>{if(e.target===box)box.remove()};});
+})();
+</script></body></html>

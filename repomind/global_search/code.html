@@ -1,0 +1,97 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed-variant":"#2f2ebe","on-secondary-fixed-variant":"#004e5c","on-tertiary-fixed-variant":"#005236","surface-container-low":"#171b27","surface-container":"#1b1f2b","surface-container-highest":"#313441","secondary-fixed-dim":"#4cd7f6","on-tertiary":"#003824","primary":"#c0c1ff","surface-container-lowest":"#0a0e19","tertiary-fixed-dim":"#4edea3","secondary-fixed":"#acedff","inverse-surface":"#dfe2f2","on-secondary-fixed":"#001f26","on-background":"#dfe2f2","on-tertiary-fixed":"#002113","tertiary-container":"#00885d","on-tertiary-container":"#000703","surface-variant":"#313441","on-error-container":"#ffdad6","outline-variant":"#464554","secondary-container":"#03b5d3","error":"#ffb4ab","primary-fixed-dim":"#c0c1ff","primary-container":"#8083ff","error-container":"#93000a","on-surface-variant":"#c7c4d7","secondary":"#4cd7f6","on-primary-container":"#0d0096","inverse-primary":"#494bd6","on-secondary-container":"#00424e","surface-container-high":"#262a36","surface-tint":"#c0c1ff","on-error":"#690005","surface-dim":"#0f131e","tertiary-fixed":"#6ffbbe","outline":"#908fa0","on-primary-fixed":"#07006c","primary-fixed":"#e1e0ff","background":"#0f131e","on-secondary":"#003640","on-surface":"#dfe2f2","tertiary":"#4edea3","surface-bright":"#353945","on-primary":"#1000a9","surface":"#0f131e","inverse-on-surface":"#2c303c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"xs":"0.25rem","gutter":"1rem","margin-mobile":"1rem","sm":"0.5rem","lg":"1.5rem","margin-desktop":"2rem","xl":"2.5rem","md":"1rem","base":"4px"},"fontFamily":{"display-lg":["Inter"],"headline-md":["Inter"],"label-sm":["JetBrains Mono"],"headline-lg":["Inter"],"code-md":["JetBrains Mono"],"body-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"1.2","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"600"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"450"}],"body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=account_circle,account_tree,activity,chat,folder_open,insights,person,search,settings" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/><style id="repomind-polish">
+:root{--rm-cyan:#4cd7f6;--rm-purple:#c0c1ff;--rm-green:#4edea3;--rm-bg:#0f131e;--rm-card:#1b1f2b;}
+html{scroll-behavior:smooth} body{background:var(--rm-bg)!important}
+/* Sidebar */
+aside{transition:box-shadow .35s ease,background .35s ease!important}
+aside:hover{box-shadow:16px 0 60px rgba(76,215,246,.06)!important}
+aside nav a{position:relative;overflow:hidden;border-radius:0 12px 12px 0!important;margin:2px 8px 2px 0!important}
+aside nav a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--rm-cyan),var(--rm-purple));transform:scaleY(0);transform-origin:center;transition:transform .25s ease}
+aside nav a:hover::before{transform:scaleY(1)}
+aside nav a:hover{transform:translateX(4px);background:rgba(76,215,246,.07)!important;box-shadow:0 8px 25px rgba(0,0,0,.16)}
+aside nav a .material-symbols-outlined{transition:transform .25s ease,color .25s ease}
+aside nav a:hover .material-symbols-outlined{transform:scale(1.12);color:var(--rm-cyan)}
+/* Header search */
+header.fixed .group input{height:40px!important;background:rgba(49,52,65,.62)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.02),0 6px 24px rgba(0,0,0,.12);transition:.25s ease}
+header.fixed .group input:hover{border-color:rgba(76,215,246,.35)!important;box-shadow:0 0 0 4px rgba(76,215,246,.04),0 8px 28px rgba(0,0,0,.18)}
+header.fixed .group input:focus{transform:translateY(-1px);box-shadow:0 0 0 4px rgba(76,215,246,.08),0 10px 35px rgba(0,0,0,.22)!important}
+/* Metric and content cards */
+main section>div{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+main section>div:hover{transform:translateY(-4px);box-shadow:0 18px 45px rgba(0,0,0,.22),0 0 30px rgba(76,215,246,.035);border-color:rgba(76,215,246,.16)!important}
+/* Do not lift nested utility rows */
+main section>div div{ }
+svg path:last-of-type{filter:drop-shadow(0 0 8px rgba(76,215,246,.38));transition:filter .3s ease}
+main section>div:hover svg path:last-of-type{filter:drop-shadow(0 0 14px rgba(76,215,246,.65))}
+button,select{transition:transform .2s ease,box-shadow .2s ease,background .2s ease!important}
+button:hover,select:hover{transform:translateY(-2px)}
+/* Ambient grid */
+main{position:relative}
+main::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(192,193,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(192,193,255,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
+@media(max-width:900px){aside{width:220px!important}.pl-72{padding-left:220px!important}.left-72{left:220px!important}}
+</style><style id="repomind-search-polish">
+:root{--rm-cyan:#4cd7f6;--rm-purple:#c0c1ff;--rm-card:#1b1f2b}
+/* compact global search, matching the RepoMind app chrome */
+#globalSearch{height:46px!important;padding-top:0!important;padding-bottom:0!important;font-size:14px!important;box-shadow:0 10px 35px rgba(0,0,0,.18),inset 0 0 0 1px rgba(255,255,255,.02);transition:.25s ease}
+#globalSearch:hover{border-color:rgba(76,215,246,.38)!important;transform:translateY(-1px)}
+#globalSearch:focus{box-shadow:0 0 0 4px rgba(76,215,246,.08),0 14px 42px rgba(0,0,0,.24)!important;transform:translateY(-2px)}
+.quick-search,#results>button,#results>div{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important;border:1px solid rgba(144,143,160,.12)!important}
+.quick-search:hover,#results>button:hover{transform:translateX(5px);box-shadow:0 12px 28px rgba(0,0,0,.22);border-color:rgba(76,215,246,.22)!important}
+.quick-search .material-symbols-outlined{transition:transform .25s ease}
+.quick-search:hover .material-symbols-outlined{transform:scale(1.15) rotate(-4deg)}
+/* result highlight */
+#results mark{background:rgba(76,215,246,.15);color:#fff;border-radius:4px;padding:0 2px}
+/* Search page heading glow */
+main{position:relative}main::after{content:"";position:absolute;top:30px;right:8%;width:260px;height:260px;border-radius:50%;background:rgba(76,215,246,.08);filter:blur(90px);pointer-events:none}
+</style></head><body class="bg-background font-body-md text-body-md text-on-background"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low/80 backdrop-blur-xl z-50 flex flex-col border-r border-outline-variant/20 shadow-xl"><div class="p-lg flex items-center gap-md border-b border-outline-variant/10"><img alt="RepoMind Logo" class="h-8 w-auto object-contain" src="../repomind_logo/screen.png"/><span class="font-headline-md text-headline-md text-on-surface">RepoMind</span></div><nav class="flex-1 py-md overflow-y-auto" data-active-classes="bg-primary/10 text-primary border-l-2 border-primary"><div class="px-md mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Workspace</div><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span>Dashboard</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="repo-explorer" href="#"><span class="material-symbols-outlined text-[20px]">folder_open</span>Repo Explorer</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="ai-chat" href="#"><span class="material-symbols-outlined text-[20px]">chat</span>AI Chat</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="architecture" href="#"><span class="material-symbols-outlined text-[20px]">account_tree</span>Architecture</a><div class="px-md mt-lg mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Analysis</div><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="insights" href="#"><span class="material-symbols-outlined text-[20px]">insights</span>Insights</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="activity" href="#"><span class="material-symbols-outlined text-[20px]">drive_file_rename_outline</span>Activity</a><div class="px-md mt-lg mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">System</div><a aria-current="page" class="flex items-center px-lg py-md transition-all gap-md bg-primary/10 text-primary border-l-2 border-primary" data-path="search" href="#"><span class="material-symbols-outlined text-[20px]">search</span>Global Search</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav><div class="mt-auto p-md bg-surface-container-lowest/50 border-t border-outline-variant/10"><div class="flex items-center gap-md p-sm rounded-xl hover:bg-surface-container-highest/30 cursor-pointer transition-colors"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface leading-tight">Subhankar Matia</span><span class="text-[10px] text-outline font-code-md">dev-mode: active</span></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/40 backdrop-blur-md z-40 border-b border-outline-variant/10 flex items-center px-lg justify-between"><div class="flex items-center gap-sm font-code-md text-code-md text-on-surface-variant"><span class="text-primary">repomind</span><span class="text-outline">/</span><span>src</span><span class="text-outline">/</span><span class="text-on-surface">core-engine</span></div><div class="flex-1 max-w-xl mx-xl"><div class="relative flex items-center group"><span class="material-symbols-outlined absolute left-md text-on-surface-variant group-focus-within:text-secondary transition-colors">search</span><input class="w-full bg-surface-container-highest/50 border border-outline-variant/20 rounded-full py-xs pl-xl pr-md text-body-md text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all" placeholder="Search codebase... (Cmd + K)" type="text"/></div></div><div class="flex items-center gap-md"><div class="w-2 h-2 rounded-full bg-tertiary"></div><span class="font-label-sm text-label-sm text-on-surface-variant">Syncing...</span></div></header><main class="flex-1 pt-16 bg-surface w-full"><div class="flex flex-col w-full relative">
+<div class="absolute inset-0 overflow-hidden pointer-events-none"><div class="absolute -top-40 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-[100px]"></div><div class="absolute top-1/2 -left-20 w-80 h-80 bg-primary/5 rounded-full blur-[90px]"></div></div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-lg lg:px-xl py-lg flex flex-col gap-xl">
+<header class="flex flex-col gap-md border-b border-surface-container-highest/50 pb-lg">
+<div class="flex items-center gap-xs font-code-md text-code-md text-secondary"><span class="material-symbols-outlined text-[16px]">search</span><span>GLOBAL_SEARCH</span></div>
+<h1 class="font-display-lg text-display-lg text-on-surface">Search your codebase</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Find files, functions, components, routes, and repository references from one place.</p>
+<div class="relative flex items-center group max-w-3xl"><span class="material-symbols-outlined absolute left-md text-on-surface-variant group-focus-within:text-secondary transition-colors">search</span><input id="globalSearch" class="w-full bg-surface-container-highest/60 border border-outline-variant/20 rounded-full py-md pl-xl pr-md text-body-md text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all" placeholder="Search codebase... (Cmd + K)" autocomplete="off"/><kbd class="absolute right-md text-[10px] text-outline border border-outline-variant/30 rounded px-2 py-1">ENTER</kbd></div>
+</header>
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<div class="lg:col-span-2 bg-surface-container rounded-xl p-lg border border-surface-container-highest/30 shadow-lg">
+<div class="flex items-center justify-between mb-md"><h2 class="font-headline-md text-headline-md text-on-surface">Search Results</h2><span id="resultCount" class="font-label-sm text-label-sm text-on-surface-variant">0 matches</span></div>
+<div id="results" class="flex flex-col gap-sm"><div class="bg-surface-container-high rounded-lg p-md text-on-surface-variant">Start typing to search the local RepoMind project.</div></div>
+</div>
+<div class="bg-surface-container rounded-xl p-lg border border-surface-container-highest/30 shadow-lg"><h2 class="font-headline-md text-headline-md text-on-surface mb-md">Quick Search</h2><div class="flex flex-col gap-sm">
+<button data-q="architecture" class="quick-search text-left bg-surface-container-high hover:bg-surface-container-highest rounded-lg p-md transition-colors"><span class="material-symbols-outlined text-secondary">account_tree</span><div><div class="text-on-surface">Architecture</div><div class="text-sm text-on-surface-variant">Find architecture-related code</div></div></button>
+<button data-q="auth" class="quick-search text-left bg-surface-container-high hover:bg-surface-container-highest rounded-lg p-md transition-colors"><span class="material-symbols-outlined text-primary">lock</span><div><div class="text-on-surface">Authentication</div><div class="text-sm text-on-surface-variant">Find auth and token references</div></div></button>
+<button data-q="api" class="quick-search text-left bg-surface-container-high hover:bg-surface-container-highest rounded-lg p-md transition-colors"><span class="material-symbols-outlined text-tertiary">api</span><div><div class="text-on-surface">API</div><div class="text-sm text-on-surface-variant">Find API and endpoint references</div></div></button>
+</div></div>
+</section>
+</div></div></main></div>
+<script>
+(function() {
+  const routes = {'dashboard': 'dashboard/code.html', 'repo-explorer': 'explorer_react/code.html', 'ai-chat': 'ai_assistant_repomind/code.html', 'architecture': 'architecture_react_reconciler/code.html', 'insights': 'insights_facebook_react/code.html', 'activity': 'contributors_facebook_react/code.html', 'search': 'global_search/code.html', 'global-search': 'global_search/code.html', 'settings': 'chat_assistant/code.html', 'chat-ai': 'chat_assistant/code.html', 'analysis-history': 'insights_facebook_react/code.html', 'repositories': 'explorer_react/code.html'};
+  function go(path) {
+    const target = routes[path];
+    if (!target) return;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: 'repomind-navigate', path }, '*');
+    } else {
+      window.location.href = '../' + target;
+    }
+  }
+  document.addEventListener('click', function(e) {
+    const link = e.target.closest('a[data-path]');
+    if (!link) return;
+    const path = link.getAttribute('data-path');
+    if (routes[path]) { e.preventDefault(); go(path); }
+  });
+  window.RepoMindNavigate = go;
+})();
+</script>
+<script src="../backend-client.js"></script><script>
+(function(){
+ const input=document.getElementById('globalSearch'), results=document.getElementById('results'), count=document.getElementById('resultCount');
+ async function run(q){ q=q.trim(); if(!q){results.innerHTML='<div class="bg-surface-container-high rounded-lg p-md text-on-surface-variant">Start typing to search the local RepoMind project.</div>';count.textContent='0 matches';return;} results.innerHTML='<div class="bg-surface-container-high rounded-lg p-md text-on-surface-variant">Searching...</div>'; try{ const r=await fetch('/api/search?q='+encodeURIComponent(q)); const d=await r.json(); count.textContent=(d.results?.length||0)+' matches'; results.innerHTML=(d.results||[]).map(x=>'<button class="text-left bg-surface-container-high hover:bg-surface-container-highest rounded-lg p-md transition-colors"><div class="flex items-center justify-between gap-md"><span class="font-code-md text-code-md text-secondary">'+escapeHtml(x.path||'')+'</span><span class="text-xs text-outline">'+escapeHtml(x.type||'file')+'</span></div><div class="text-on-surface mt-xs">'+escapeHtml(x.title||'')+'</div><div class="text-sm text-on-surface-variant mt-xs">'+escapeHtml(x.snippet||'')+'</div></button>').join('') || '<div class="bg-surface-container-high rounded-lg p-md text-on-surface-variant">No matches found.</div>'; }catch(e){results.innerHTML='<div class="bg-error-container/30 rounded-lg p-md text-error">Backend search is unavailable. Start RepoMind with npm start.</div>';count.textContent='0 matches';} }
+ function escapeHtml(s){return String(s).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','\"':'&quot;'}[c]));}
+ input?.addEventListener('keydown',e=>{if(e.key==='Enter')run(input.value)});
+ document.querySelectorAll('.quick-search').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.q;run(input.value)}));
+ window.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();input.focus();}});
+})();
+</script></body></html>

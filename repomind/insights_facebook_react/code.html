@@ -1,0 +1,256 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed-variant":"#2f2ebe","on-secondary-fixed-variant":"#004e5c","on-tertiary-fixed-variant":"#005236","surface-container-low":"#171b27","surface-container":"#1b1f2b","surface-container-highest":"#313441","secondary-fixed-dim":"#4cd7f6","on-tertiary":"#003824","primary":"#c0c1ff","surface-container-lowest":"#0a0e19","tertiary-fixed-dim":"#4edea3","secondary-fixed":"#acedff","inverse-surface":"#dfe2f2","on-secondary-fixed":"#001f26","on-background":"#dfe2f2","on-tertiary-fixed":"#002113","tertiary-container":"#00885d","on-tertiary-container":"#000703","surface-variant":"#313441","on-error-container":"#ffdad6","outline-variant":"#464554","secondary-container":"#03b5d3","error":"#ffb4ab","primary-fixed-dim":"#c0c1ff","primary-container":"#8083ff","error-container":"#93000a","on-surface-variant":"#c7c4d7","secondary":"#4cd7f6","on-primary-container":"#0d0096","inverse-primary":"#494bd6","on-secondary-container":"#00424e","surface-container-high":"#262a36","surface-tint":"#c0c1ff","on-error":"#690005","surface-dim":"#0f131e","tertiary-fixed":"#6ffbbe","outline":"#908fa0","on-primary-fixed":"#07006c","primary-fixed":"#e1e0ff","background":"#0f131e","on-secondary":"#003640","on-surface":"#dfe2f2","tertiary":"#4edea3","surface-bright":"#353945","on-primary":"#1000a9","surface":"#0f131e","inverse-on-surface":"#2c303c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"xs":"0.25rem","gutter":"1rem","margin-mobile":"1rem","sm":"0.5rem","lg":"1.5rem","margin-desktop":"2rem","xl":"2.5rem","md":"1rem","base":"4px"},"fontFamily":{"display-lg":["Inter"],"headline-md":["Inter"],"label-sm":["JetBrains Mono"],"headline-lg":["Inter"],"code-md":["JetBrains Mono"],"body-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"1.2","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"600"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"450"}],"body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=account_circle,account_tree,activity,chat,folder_open,insights,person,search,settings" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-body-md text-on-background"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low/80 backdrop-blur-xl z-50 flex flex-col border-r border-outline-variant/20 shadow-xl"><div class="p-lg flex items-center gap-md border-b border-outline-variant/10"><img alt="RepoMind Logo" class="h-8 w-auto object-contain" src="../repomind_logo/screen.png"/><span class="font-headline-md text-headline-md text-on-surface">RepoMind</span></div><nav class="flex-1 py-md overflow-y-auto" data-active-classes="bg-primary/10 text-primary border-l-2 border-primary"><div class="px-md mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Workspace</div><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span>Dashboard</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="repo-explorer" href="#"><span class="material-symbols-outlined text-[20px]">folder_open</span>Repo Explorer</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="ai-chat" href="#"><span class="material-symbols-outlined text-[20px]">chat</span>AI Chat</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="architecture" href="#"><span class="material-symbols-outlined text-[20px]">account_tree</span>Architecture</a><div class="px-md mt-lg mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Analysis</div><a aria-current="page" class="flex items-center px-lg py-md transition-all gap-md bg-primary/10 text-primary border-l-2 border-primary" data-path="insights" href="#"><span class="material-symbols-outlined text-[20px]">insights</span>Insights</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="activity" href="#"><span class="material-symbols-outlined text-[20px]">drive_file_rename_outline</span>Activity</a><div class="px-md mt-lg mb-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">System</div><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="search" href="#"><span class="material-symbols-outlined text-[20px]">search</span>Global Search</a><a class="flex items-center px-lg py-md text-on-surface-variant hover:bg-surface-container-highest/30 hover:text-on-surface transition-all gap-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav><div class="mt-auto p-md bg-surface-container-lowest/50 border-t border-outline-variant/10"><div class="flex items-center gap-md p-sm rounded-xl hover:bg-surface-container-highest/30 cursor-pointer transition-colors"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface leading-tight">Subhankar Matia</span><span class="text-[10px] text-outline font-code-md">dev-mode: active</span></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/40 backdrop-blur-md z-40 border-b border-outline-variant/10 flex items-center px-lg justify-between"><div class="flex items-center gap-sm font-code-md text-code-md text-on-surface-variant"><span class="text-primary">repomind</span><span class="text-outline">/</span><span>src</span><span class="text-outline">/</span><span class="text-on-surface">core-engine</span></div><div class="flex-1 max-w-xl mx-xl"><div class="relative flex items-center group"><span class="material-symbols-outlined absolute left-md text-on-surface-variant group-focus-within:text-secondary transition-colors">search</span><input class="w-full bg-surface-container-highest/50 border border-outline-variant/20 rounded-full py-xs pl-xl pr-md text-body-md text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all" placeholder="Search codebase... (Cmd + K)" type="text"/></div></div><div class="flex items-center gap-md"><div class="w-2 h-2 rounded-full bg-tertiary"></div><span class="font-label-sm text-label-sm text-on-surface-variant">Syncing...</span></div></header><main class="flex-1 pt-16 bg-surface w-full"><div class="flex flex-col w-full relative">
+<!-- Atmospheric Background Glow -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none">
+<div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/10 rounded-full blur-[100px] animate-pulse" style="animation-duration: 8s;"></div>
+<div class="absolute top-1/3 -left-20 w-80 h-80 bg-secondary/5 rounded-full blur-[80px] animate-pulse" style="animation-duration: 12s;"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-lg lg:px-xl py-lg flex flex-col gap-xl">
+<!-- Dashboard Header -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-md border-b border-surface-container-highest/50 pb-lg">
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-xs font-code-md text-code-md text-secondary">
+<span class="material-symbols-outlined text-[16px]">analytics</span>
+<span>REPOSITORY_INSIGHTS</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface">facebook/react</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+          Deep-dive analysis of repository health, contributor dynamics, and architectural stability. Real-time metrics processing active.
+        </p>
+</div>
+<div class="flex items-center gap-sm">
+<div class="px-md py-sm bg-surface-container rounded-lg flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-tertiary shadow-[0_0_8px_rgba(78,222,163,0.6)]"></div>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">Live Sync</span>
+</div>
+<button class="px-md py-sm bg-primary text-on-primary rounded-lg font-label-sm text-label-sm uppercase hover:bg-primary-fixed transition-all shadow-[0_0_15px_rgba(192,193,255,0.3)] hover:shadow-[0_0_25px_rgba(192,193,255,0.5)]">
+          Export Report
+        </button>
+</div>
+</header>
+<!-- Top Level Metrics -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Metric Card 1 -->
+<div class="bg-surface-container p-lg rounded-xl flex flex-col gap-md relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Total Commits</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">commit</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">164,892</span>
+<span class="font-code-md text-code-md text-tertiary mb-1 flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 12%</span>
+</div>
+</div>
+<!-- Metric Card 2 -->
+<div class="bg-surface-container p-lg rounded-xl flex flex-col gap-md relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Active Contributors</span>
+<span class="material-symbols-outlined text-primary text-[20px]">groups</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">1,642</span>
+<span class="font-code-md text-code-md text-tertiary mb-1 flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 4%</span>
+</div>
+</div>
+<!-- Metric Card 3 -->
+<div class="bg-surface-container p-lg rounded-xl flex flex-col gap-md relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-error opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Open Issues</span>
+<span class="material-symbols-outlined text-error text-[20px]">bug_report</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">943</span>
+<span class="font-code-md text-code-md text-error mb-1 flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 2%</span>
+</div>
+</div>
+<!-- Metric Card 4 -->
+<div class="bg-surface-container p-lg rounded-xl flex flex-col gap-md relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Build Health</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">health_and_safety</span>
+</div>
+<div class="flex items-end gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">99.8%</span>
+<span class="font-code-md text-code-md text-on-surface-variant mb-1">Pass Rate</span>
+</div>
+</div>
+</section>
+<!-- Main Visualizations Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Commit Activity (Spans 2 columns) -->
+<div class="lg:col-span-2 bg-surface-container rounded-xl p-lg flex flex-col gap-md shadow-lg border border-surface-container-highest/30">
+<div class="flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md text-on-surface">Commit Activity (90 Days)</h2>
+<select class="bg-surface-container-highest border-none text-on-surface-variant font-code-md text-code-md rounded-md px-sm py-xs focus:ring-1 focus:ring-secondary/50 outline-none">
+<option>Last 90 Days</option>
+<option>Last 6 Months</option>
+<option>All Time</option>
+</select>
+</div>
+<div class="flex-1 min-h-[250px] relative w-full flex items-end">
+<!-- Decorative Area Chart SVG -->
+<svg class="w-full h-full preserve-3d" preserveaspectratio="none" viewbox="0 0 800 200">
+<defs>
+<lineargradient id="areaGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="var(--secondary)" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="var(--secondary)" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Grid lines -->
+<path d="M0 40 H800 M0 80 H800 M0 120 H800 M0 160 H800" fill="none" opacity="0.5" stroke="var(--surface-container-highest)" stroke-width="1"></path>
+<!-- Data Path -->
+<path class="drop-shadow-[0_0_8px_rgba(76,215,246,0.5)]" d="M0 180 Q 50 150 100 160 T 200 120 T 300 140 T 400 80 T 500 110 T 600 40 T 700 90 T 800 20" fill="url(#areaGradient)" stroke="var(--secondary)" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Language Distribution -->
+<div class="bg-surface-container rounded-xl p-lg flex flex-col gap-md shadow-lg border border-surface-container-highest/30">
+<h2 class="font-headline-md text-headline-md text-on-surface">Language Composition</h2>
+<div class="flex-1 flex flex-col justify-center items-center relative min-h-[250px]">
+<!-- Donut Chart SVG -->
+<svg class="w-48 h-48 drop-shadow-[0_0_15px_rgba(192,193,255,0.15)]" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="40" stroke="var(--surface-container-highest)" stroke-width="12"></circle>
+<!-- Segment 1: JS/TS -->
+<circle class="origin-center -rotate-90 transition-all duration-1000" cx="50" cy="50" fill="none" r="40" stroke="var(--primary)" stroke-dasharray="175.9 251.2" stroke-dashoffset="0" stroke-width="12"></circle>
+<!-- Segment 2: C++ -->
+<circle class="origin-center -rotate-90 transition-all duration-1000 delay-100" cx="50" cy="50" fill="none" r="40" stroke="var(--secondary)" stroke-dasharray="50.2 251.2" stroke-dashoffset="-175.9" stroke-width="12"></circle>
+<!-- Segment 3: Other -->
+<circle class="origin-center -rotate-90 transition-all duration-1000 delay-200" cx="50" cy="50" fill="none" r="40" stroke="var(--tertiary)" stroke-dasharray="25.1 251.2" stroke-dashoffset="-226.1" stroke-width="12"></circle>
+<text fill="var(--on-surface)" font-family="Inter" font-size="20" font-weight="600" text-anchor="middle" x="50" y="55">70%</text>
+</svg>
+<div class="w-full mt-md flex flex-col gap-xs font-code-md text-code-md">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-sm bg-primary"></div><span class="text-on-surface-variant">JavaScript/TS</span></div>
+<span class="text-on-surface">70.0%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-sm bg-secondary"></div><span class="text-on-surface-variant">C++</span></div>
+<span class="text-on-surface">20.0%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-sm bg-tertiary"></div><span class="text-on-surface-variant">Other</span></div>
+<span class="text-on-surface">10.0%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep Analysis Sections Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Dependency Graph Health -->
+<div class="bg-surface-container-low p-lg rounded-xl border border-surface-container-highest/20 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-sm mb-md">
+<div class="p-sm bg-surface-container-highest rounded-lg group-hover:bg-tertiary/10 transition-colors">
+<span class="material-symbols-outlined text-tertiary">account_tree</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Dependency Graph</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">
+          Analysis of internal module coupling and external package reliance. Graph structure indicates highly modular core.
+        </p>
+<div class="flex flex-col gap-sm font-code-md text-code-md">
+<div class="flex justify-between items-center bg-surface p-sm rounded-md border border-surface-container-highest/50">
+<span class="text-outline">Max Depth</span>
+<span class="text-secondary">4 levels</span>
+</div>
+<div class="flex justify-between items-center bg-surface p-sm rounded-md border border-surface-container-highest/50">
+<span class="text-outline">Circular Deps</span>
+<span class="text-tertiary">0 detected</span>
+</div>
+<div class="flex justify-between items-center bg-surface p-sm rounded-md border border-surface-container-highest/50">
+<span class="text-outline">Outdated Packages</span>
+<span class="text-primary">12 packages</span>
+</div>
+</div>
+<button class="mt-md w-full py-sm border border-outline-variant/30 rounded-lg font-label-sm text-label-sm text-on-surface hover:bg-surface-container-highest/50 transition-colors">
+          View Interactive Graph
+        </button>
+</div>
+<!-- Potential Security Issues -->
+<div class="bg-surface-container-low p-lg rounded-xl border border-surface-container-highest/20 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-sm mb-md">
+<div class="p-sm bg-surface-container-highest rounded-lg group-hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined text-error">security</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Security Audit</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">
+          Automated static analysis scanning for vulnerabilities, hardcoded secrets, and unsafe patterns.
+        </p>
+<div class="flex items-center justify-center py-md mb-md">
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle cx="48" cy="48" fill="transparent" r="40" stroke="var(--surface-container-highest)" stroke-width="6"></circle>
+<circle class="drop-shadow-[0_0_8px_rgba(255,180,171,0.5)]" cx="48" cy="48" fill="transparent" r="40" stroke="var(--error)" stroke-dasharray="251.2" stroke-dashoffset="201" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-lg text-headline-lg text-error leading-none">3</span>
+<span class="font-label-sm text-label-sm text-outline">LOW</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-xs font-code-md text-code-md">
+<div class="px-sm py-xs bg-error/5 text-error rounded border border-error/10 truncate">
+             Prototype pollution in dev-utils
+          </div>
+<div class="px-sm py-xs bg-error/5 text-error rounded border border-error/10 truncate">
+             RegEx Denial of Service (ReDoS)
+          </div>
+</div>
+</div>
+<!-- Unused Code Detection -->
+<div class="bg-surface-container-low p-lg rounded-xl border border-surface-container-highest/20 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-sm mb-md">
+<div class="p-sm bg-surface-container-highest rounded-lg group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">cleaning_services</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Dead Code</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">
+          Identification of unreachable blocks, unused exports, and deprecated API surface area.
+        </p>
+<div class="flex flex-col gap-md">
+<div class="flex justify-between items-end">
+<span class="font-headline-lg text-headline-lg text-on-surface">2.4MB</span>
+<span class="font-label-sm text-label-sm text-outline uppercase">Est. Bloat</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mb-sm overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 15%"></div>
+</div>
+<ul class="font-code-md text-code-md text-on-surface-variant flex flex-col gap-xs">
+<li class="flex items-center gap-sm"><span class="w-1 h-1 bg-outline rounded-full"></span> 42 Unused Exports</li>
+<li class="flex items-center gap-sm"><span class="w-1 h-1 bg-outline rounded-full"></span> 18 Deprecated Components</li>
+<li class="flex items-center gap-sm"><span class="w-1 h-1 bg-outline rounded-full"></span> 128 Dead Branches</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</div></main></div>
+<script>
+(function() {
+  const routes = {'dashboard': 'dashboard/code.html', 'repo-explorer': 'explorer_react/code.html', 'ai-chat': 'ai_assistant_repomind/code.html', 'architecture': 'architecture_react_reconciler/code.html', 'insights': 'insights_facebook_react/code.html', 'activity': 'contributors_facebook_react/code.html', 'search': 'global_search/code.html', 'global-search': 'global_search/code.html', 'settings': 'chat_assistant/code.html', 'chat-ai': 'chat_assistant/code.html', 'analysis-history': 'insights_facebook_react/code.html', 'repositories': 'explorer_react/code.html'};
+  function go(path) {
+    const target = routes[path];
+    if (!target) return;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: 'repomind-navigate', path }, '*');
+    } else {
+      window.location.href = '../' + target;
+    }
+  }
+  document.addEventListener('click', function(e) {
+    const link = e.target.closest('a[data-path]');
+    if (!link) return;
+    const path = link.getAttribute('data-path');
+    if (routes[path]) { e.preventDefault(); go(path); }
+  });
+  window.RepoMindNavigate = go;
+})();
+</script>
+<script src="../backend-client.js"></script></body></html>
