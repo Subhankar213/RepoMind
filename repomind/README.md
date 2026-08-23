@@ -1,53 +1,168 @@
-# RepoMind - VS Code
+# RepoMind 🧠
 
-This version keeps the original Stitch screen structure and visual designs. The project now has a single entry point: `index.html`.
+RepoMind is a modern AI-powered codebase intelligence platform designed to help developers understand, explore, and navigate complex repositories.
 
-## Run in VS Code
+## ✨ Features
 
-1. Extract the ZIP.
-2. Open the `stitch_repomind` folder in VS Code.
-3. Open `index.html`.
-4. Right-click it and choose **Open with Live Server**.
-5. RepoMind opens in one browser tab. Use the existing navigation inside the screens to move between the available pages.
+- 📊 Interactive repository dashboard
+- 🔍 Global codebase search
+- 🤖 AI-powered code assistance
+- 🗺️ Architecture and dependency visualization
+- 📈 Repository insights and activity
+- 🔐 Security analysis interface
+- 📁 Repository file exploration
+- 🔗 GitHub and LinkedIn profile integration
+- ⚡ Interactive hover effects and animations
+- 🖥️ Node.js backend
+- 🔄 Dynamic navigation between application sections
 
-No npm or Next.js setup is required. Tailwind CSS and Google Fonts are loaded from their existing CDN links, so internet access is recommended.
+## 🛠️ Tech Stack
 
-## Structure
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- Git
+- GitHub
 
-- `index.html` - single entry point
-- `ai_assistant_repomind/` - AI Assistant screen
-- `chat_assistant/` - Chat Assistant screen
-- `explorer_react/` - Repository Explorer
-- `architecture_react_reconciler/` - Architecture screen
-- `insights_facebook_react/` - Repository Insights
-- `contributors_facebook_react/` - Contributors screen
-- `repomind_ai_codebase_intelligence/` - Codebase Intelligence screen
-- `deep_space_intelligence/` - original design notes
-- `repomind_logo/` - original logo asset
+## 📋 Prerequisites
 
-The original HTML screens are preserved. The only functional addition is routing so the existing navigation can switch screens while the app is opened through the single `index.html` entry point.
+Before running RepoMind, make sure you have installed:
 
+- Node.js
+- npm
+- Git
+- VS Code (recommended)
 
-## Backend-enabled run
+Check your installations:
 
-This build keeps the existing screen folders and HTML structure, and adds a lightweight Node.js backend.
+    node --version
+    npm --version
+    git --version
 
-1. Install Node.js if needed.
-2. Open this folder in VS Code.
-3. Open Terminal and run `npm start`.
-4. Open `http://localhost:3000` in your browser.
+## 🚀 Installation & Setup
 
-No `npm install` is required because the backend uses Node.js built-in modules only.
+### 1. Clone the Repository
 
-### Local API features
-- `GET /api/health` backend status
-- `POST /api/chat` persistent local chat endpoint
-- `GET /api/history` chat, analysis, and search history
-- `POST /api/analyze` analysis records
-- `GET /api/search?q=...` local search endpoint scaffold
+    git clone https://github.com/Subhankar213/RepoMind.git
 
-Data is stored locally in `data/store.json`. The UI design is unchanged; the shared `backend-client.js` only adds behavior to existing chat/search controls.
+### 2. Navigate to the Project
 
+    cd RepoMind
 
-## Updated navigation
-Open `index.html` through the Node server. Dashboard is the default screen, and the sidebar now includes Dashboard and Global Search. Global Search uses the local backend to search project files. A local favicon is included so no external builder branding is used.
+### 3. Install Dependencies
+
+    npm install
+
+### 4. Start the Application
+
+    npm start
+
+### 5. Open in Browser
+
+Open the following URL:
+
+    http://localhost:3000
+
+The RepoMind landing page will open first. From there, you can navigate to the dashboard and other sections.
+
+## 📁 Project Structure
+
+    RepoMind/
+    │
+    ├── index.html
+    ├── server.js
+    ├── package.json
+    ├── package-lock.json
+    ├── start.bat
+    │
+    ├── repomind_logo/
+    ├── ai_assistant_repomind/
+    ├── architecture_react_reconciler/
+    ├── chat_assistant/
+    ├── contributors_facebook_react/
+    ├── explorer_react/
+    ├── insights_facebook_react/
+    └── repomind_ai_codebase_intelligence/
+
+## ⚙️ Available Scripts
+
+Start the application:
+
+    npm start
+
+Install dependencies:
+
+    npm install
+
+## 🌐 Application Sections
+
+- Landing Page
+- Dashboard
+- Repo Explorer
+- AI Chat
+- Architecture
+- Insights
+- Activity
+- Global Search
+- Settings
+
+## 🔧 Backend
+
+RepoMind includes a Node.js and Express.js backend that runs the application locally and provides the foundation for repository-related functionality and future API integrations.
+
+Local server:
+
+    http://localhost:3000
+
+## 🔗 Developer Profiles
+
+### GitHub
+
+https://github.com/Subhankar213
+
+### LinkedIn
+
+https://www.linkedin.com/in/subhankar-matia-0737b3307/
+
+## 👨‍💻 Author
+
+**Subhankar Matia**
+
+Computer Science & Engineering Student and Developer.
+
+GitHub: https://github.com/Subhankar213
+
+LinkedIn: https://www.linkedin.com/in/subhankar-matia-0737b3307/
+
+## 🚀 Future Improvements
+
+- Real GitHub repository integration
+- AI-powered repository analysis
+- Real-time codebase indexing
+- Advanced dependency visualization
+- Security vulnerability detection
+- Repository analytics
+- Authentication and user accounts
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Commit your changes
+5. Push your branch
+6. Open a Pull Request
+
+## ⭐ Support
+
+If you like RepoMind, consider giving the repository a ⭐ on GitHub.
+
+Your support and feedback are appreciated!
+
+## 📄 License
+
+This project is currently available for educational and personal development purposes.
